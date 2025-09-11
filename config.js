@@ -2,7 +2,7 @@
 // Google AI Studio에서 발급받은 API 키를 여기에 입력하세요
 // https://makersuite.google.com/app/apikey
 
-const GEMINI_API_KEY = 'AIzaSyCLw1cUXbOTQFR0KsS1mHK8kiOLEPeUcg0';
+const GEMINI_API_KEY = '여러분의 API 키를 여기에 입력하세요';
 
 // API 설정 검증
 if (GEMINI_API_KEY === 'YOUR_GEMINI_API_KEY_HERE' || !GEMINI_API_KEY) {
